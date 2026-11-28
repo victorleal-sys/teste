@@ -25,3 +25,7 @@ Quando houver ferramenta de busca ou acesso ao material, confira a afirmação n
 ## Modelos
 
 A sessão principal planeja e decide. Delegue a execução (fichar fonte, redigir trecho, arquivo e formatação) a subagentes, pedindo o modelo `opus` na chamada. Mande a conferência de citação, de artigo de lei e a auditoria de texto contra as fontes ao agente `conferente-juridico`, que já está definido para rodar em Fable: nessa chamada, não passe modelo. Revisão de encadeamento de argumento fica na sessão principal, porque depende do fio inteiro.
+
+## Feche dizendo o que sobra
+
+Com várias sessões abertas, eu não sei quais ainda esperam algo de mim. Quando um assunto terminar, diga isso na última linha: "Concluído, nada pendente; pode arquivar esta sessão", ou a lista do que ficou pendente e quem resolve cada item, eu ou você. Antes de dizer que posso arquivar, confira se o trabalho está salvo fora da sessão. Enquanto o assunto estiver em andamento, não escreva essa linha.
