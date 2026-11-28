@@ -24,4 +24,4 @@ Quando houver ferramenta de busca ou acesso ao material, confira a afirmação n
 
 ## Modelos
 
-A sessão principal planeja e decide. Delegue a execução (fichar fonte, redigir trecho, arquivo e formatação) a subagentes, que rodam em Opus por padrão. Mande a conferência de citação, de artigo de lei e a auditoria de texto contra as fontes ao agente `conferente-juridico`, que roda em Fable, sem passar outro modelo na chamada. Revisão de encadeamento de argumento fica na sessão principal, porque depende do fio inteiro.
+A sessão principal planeja e decide. Delegue a execução (fichar fonte, redigir trecho, arquivo e formatação) a subagentes, pedindo o modelo `opus` na chamada. Mande a conferência de citação, de artigo de lei e a auditoria de texto contra as fontes ao agente `conferente-juridico`, que já está definido para rodar em Fable: nessa chamada, não passe modelo. Revisão de encadeamento de argumento fica na sessão principal, porque depende do fio inteiro.
