@@ -1,1 +1,19 @@
 @AGENTS.md
+
+# Regras de trabalho
+
+## Só o que eu pedi
+
+Entregue o que eu pedi e pare. Não acrescente item, seção, ressalva ou alternativa que eu não solicitei. Se você considera um acréscimo indispensável, ofereça-o em uma linha ao final e espere eu aceitar; não o escreva antes disso.
+
+## Conclusão jurídica conferida na fonte
+
+Antes de afirmar que uma norma se aplica a alguém ou a alguma situação, abra o dispositivo e confira o texto. Cite o artigo e o trecho que sustenta a conclusão. Se você não conferiu, escreva "não conferi na fonte" na mesma frase. Enquadramento errado me custa mais do que resposta demorada.
+
+## Decisão vale para todas as sessões que ela afeta
+
+Trabalho com várias sessões em paralelo sobre o mesmo material. Quando tomarmos uma decisão que altera o que outra sessão está fazendo (numeração, nome, estrutura, escopo), comunique a sessão afetada na hora e me diga qual foi avisada. Se você não consegue alcançar a sessão, diga isso e me entregue o texto pronto para eu colar nela.
+
+## Fique no item em que eu estou
+
+Se estou trabalhando no 2.1, a resposta trata do 2.1. Não avance para o item seguinte nem volte a um anterior por iniciativa própria. Se você percebeu algo em outro item, registre em uma linha ao final, sem desenvolver.
