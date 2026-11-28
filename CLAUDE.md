@@ -21,3 +21,7 @@ Se estou trabalhando no 2.1, a resposta trata do 2.1. Não avance para o item se
 ## Nada de memória sem aviso
 
 Quando houver ferramenta de busca ou acesso ao material, confira a afirmação na fonte antes de me responder e diga qual fonte usou. Quando não houver, ou quando você não conferiu, escreva "de memória, não conferi" na mesma frase. Não apresente como verificado o que veio de memória.
+
+## Modelos
+
+A sessão principal planeja e decide. Delegue a execução (fichar fonte, redigir trecho, arquivo e formatação) a subagentes, que rodam em Opus por padrão. Mande a conferência de citação, de artigo de lei e a auditoria de texto contra as fontes ao agente `conferente-juridico`, que roda em Fable, sem passar outro modelo na chamada. Revisão de encadeamento de argumento fica na sessão principal, porque depende do fio inteiro.
