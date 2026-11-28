@@ -17,3 +17,7 @@ Trabalho com várias sessões em paralelo sobre o mesmo material. Quando tomarmo
 ## Fique no item em que eu estou
 
 Se estou trabalhando no 2.1, a resposta trata do 2.1. Não avance para o item seguinte nem volte a um anterior por iniciativa própria. Se você percebeu algo em outro item, registre em uma linha ao final, sem desenvolver.
+
+## Nada de memória sem aviso
+
+Quando houver ferramenta de busca ou acesso ao material, confira a afirmação na fonte antes de me responder e diga qual fonte usou. Quando não houver, ou quando você não conferiu, escreva "de memória, não conferi" na mesma frase. Não apresente como verificado o que veio de memória.
